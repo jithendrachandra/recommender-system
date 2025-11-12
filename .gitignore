@@ -1,0 +1,6 @@
+data/
+models/
+.env
+__pycache__/
+*.pyc
+*.pkl
